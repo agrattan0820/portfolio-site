@@ -5,9 +5,11 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 ## Commands
 
 ```bash
-pnpm dev      # Start development server at localhost:3000
-pnpm build    # Production build
-pnpm lint     # Run ESLint
+pnpm dev        # Start development server at localhost:3000
+pnpm lint       # Run ESLint with zero warnings allowed
+pnpm typecheck  # Generate Next.js types, then run tsc --noEmit
+pnpm prettier   # Check formatting
+pnpm build      # Production build
 ```
 
 ## Architecture
@@ -19,7 +21,7 @@ This is a Next.js 16 portfolio site using the App Router with React 19. It uses 
 - **Styling**: SCSS modules (`.module.scss` files in `styles/`)
 - **Animations**: GSAP with ScrollTrigger for intro and scroll-based animations
 - **Smooth Scrolling**: Lenis library wrapping the app
-- **Blog**: MDX files in `app/blog/post/[slug]/page.mdx` with Shiki syntax highlighting
+- **Blog**: MDX files in `app/blog/post/<slug>/content.mdx` with Shiki syntax highlighting
 
 ### Project Structure
 
