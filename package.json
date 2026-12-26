@@ -30,7 +30,7 @@
   "devDependencies": {
     "@shikijs/rehype": "^3.23.0",
     "@types/mdx": "^2.0.13",
-    "@types/node": "^24.12.0",
+    "@types/node": "^26.6.12",
     "@types/react": "^19.2.4",
     "eslint": "^9.39.4",
     "eslint-config-next": "~16.5.3",
