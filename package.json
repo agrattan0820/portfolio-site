@@ -28,7 +28,7 @@
     "sharp": "^0.35.6"
   },
   "devDependencies": {
-    "@shikijs/rehype": "^3.23.0",
+    "@shikijs/rehype": "^4.8.2",
     "@types/mdx": "^2.0.13",
     "@types/node": "^26.6.12",
     "@types/react": "^19.2.4",
