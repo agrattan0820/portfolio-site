@@ -37,7 +37,7 @@
     "eslint": "^9.39.4",
     "eslint-config-next": "~16.5.3",
     "prettier": "^3.10.3",
-    "shiki": "^3.23.0",
+    "shiki": "^4.8.2",
     "typescript": "^5.9.3"
   },
   "packageManager": "pnpm@10.24.0",
