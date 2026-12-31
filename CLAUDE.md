@@ -10,6 +10,7 @@ pnpm lint       # Run ESLint with zero warnings allowed
 pnpm typecheck  # Generate Next.js types, then run tsc --noEmit
 pnpm prettier   # Check formatting
 pnpm build      # Production build
+pnpm test:e2e   # Production build, then Playwright E2E against `pnpm start`
 ```
 
 ## Architecture
@@ -45,6 +46,10 @@ The homepage uses a GSAP-powered intro animation (`use-ball-animation.tsx`) that
 - Respects `prefers-reduced-motion`
 - ScrollTrigger animations for projects and footer
 - Skip animation with `?back=true` query param (used when navigating back from blog posts)
+
+### End-to-end tests
+
+Playwright tests live in `e2e/` and run against the production server (`pnpm start`) in Chromium. `pnpm test:e2e` builds first, then runs the suite. CI installs Chromium with `--with-deps` and reuses the workflow production build.
 
 ### MDX Configuration
 
