@@ -1,0 +1,6 @@
+{
+  "$schema": "https://unpkg.com/knip@6/schema.json",
+  "ignoreExportsUsedInFile": true,
+  "ignoreDependencies": ["sharp", "@next/mdx!"],
+  "project": ["**/*.{js,mjs,cjs,jsx,ts,tsx,mts,cts,mdx,sass,scss}!", "!e2e/**!"]
+}

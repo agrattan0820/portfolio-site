@@ -37,6 +37,12 @@ jobs:
       - name: Typecheck
         run: pnpm typecheck
 
+      - name: Dead code
+        run: pnpm knip
+
+      - name: Production dead code
+        run: pnpm knip:prod
+
       - name: Prettier
         run: pnpm prettier
 
